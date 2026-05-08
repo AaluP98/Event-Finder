@@ -1,0 +1,579 @@
+{
+  "consistency": {
+    "n_runs": 20,
+    "n_prompts": 3,
+    "overall_avg_jaccard": 0.717,
+    "per_prompt": [
+      {
+        "prompt": "I want a free in-person machine learning workshop in Amsterdam",
+        "avg_jaccard": 0.636,
+        "core_tags": [
+          "in-person",
+          "workshop",
+          "free",
+          "amsterdam",
+          "machine learning"
+        ],
+        "all_runs": [
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "event",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "event",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "amsterdam event",
+            "free workshop",
+            "free",
+            "amsterdam",
+            "machine learning",
+            "in-person workshop",
+            "machine learning workshop"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "amsterdam event",
+            "in-person event",
+            "free workshop",
+            "free event",
+            "amsterdam",
+            "machine learning",
+            "machine learning workshop"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "in-person event",
+            "amsterdam event",
+            "free workshop",
+            "free event",
+            "amsterdam",
+            "machine learning",
+            "machine learning workshop"
+          ],
+          [
+            "in-person",
+            "event",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "machine learning workshop free",
+            "workshop",
+            "amsterdam event",
+            "free workshop",
+            "free event",
+            "amsterdam",
+            "machine learning",
+            "workshop in amsterdam",
+            "machine learning workshop"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free workshop",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free workshop",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free workshop",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "free",
+            "amsterdam",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "in-person event",
+            "amsterdam event",
+            "free event",
+            "free",
+            "amsterdam",
+            "machine learning",
+            "machine learning workshop"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "europe",
+            "free",
+            "amsterdam",
+            "beginner",
+            "machine learning"
+          ],
+          [
+            "in-person",
+            "workshop",
+            "amsterdam event",
+            "in-person event",
+            "free workshop",
+            "free event",
+            "amsterdam",
+            "machine learning",
+            "machine learning workshop"
+          ]
+        ]
+      },
+      {
+        "prompt": "networking event for data scientists in Berlin",
+        "avg_jaccard": 0.606,
+        "core_tags": [
+          "in-person",
+          "data science",
+          "berlin",
+          "data scientists",
+          "networking event"
+        ],
+        "all_runs": [
+          [
+            "in-person",
+            "event",
+            "networking",
+            "data science",
+            "berlin"
+          ],
+          [
+            "in-person",
+            "event",
+            "networking",
+            "data science",
+            "berlin"
+          ],
+          [
+            "in-person",
+            "event",
+            "networking",
+            "data scientist",
+            "berlin"
+          ],
+          [
+            "in-person",
+            "event",
+            "networking",
+            "data science",
+            "berlin"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "event",
+            "networking",
+            "data science",
+            "berlin"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "in-person",
+            "data scientist",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "in-person",
+            "data scientist",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "in-person",
+            "event",
+            "networking",
+            "data science",
+            "berlin"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "event",
+            "networking",
+            "data science",
+            "berlin"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "in-person",
+            "berlin event",
+            "data science",
+            "data scientist networking",
+            "professional networking"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ],
+          [
+            "data scientists",
+            "in-person",
+            "data science",
+            "berlin",
+            "networking event"
+          ]
+        ]
+      },
+      {
+        "prompt": "open source hackathon online this month",
+        "avg_jaccard": 0.909,
+        "core_tags": [
+          "hackathon",
+          "open source",
+          "this month",
+          "online"
+        ],
+        "all_runs": [
+          [
+            "hackathon",
+            "open source",
+            "free event",
+            "this month",
+            "online"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "event",
+            "open source",
+            "this month",
+            "online"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "event",
+            "open source",
+            "this month",
+            "online"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "free",
+            "this month",
+            "online"
+          ],
+          [
+            "hackathon",
+            "event",
+            "open source",
+            "this month",
+            "online"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ],
+          [
+            "hackathon",
+            "open source",
+            "online",
+            "this month"
+          ]
+        ]
+      }
+    ]
+  },
+  "relevance": [
+    {
+      "prompt": "I want a free online webinar about climate change and sustainability for students",
+      "gold": [
+        "free",
+        "online",
+        "webinar",
+        "climate change",
+        "sustainability",
+        "students"
+      ],
+      "predicted": [
+        "free",
+        "online",
+        "webinar",
+        "climate change",
+        "sustainability",
+        "student",
+        "education",
+        "environmental",
+        "conference"
+      ],
+      "precision": 0.556,
+      "recall": 0.833,
+      "f1": 0.667
+    },
+    {
+      "prompt": "Looking for a hands-on Python coding bootcamp in Amsterdam this summer",
+      "gold": [
+        "python",
+        "coding",
+        "bootcamp",
+        "amsterdam",
+        "hands-on",
+        "summer"
+      ],
+      "predicted": [
+        "python",
+        "coding bootcamp",
+        "hands-on",
+        "amsterdam",
+        "summer",
+        "in-person",
+        "bootcamp"
+      ],
+      "precision": 0.714,
+      "recall": 0.833,
+      "f1": 0.769
+    },
+    {
+      "prompt": "Networking event for startup founders in the fintech space, in-person preferred",
+      "gold": [
+        "networking",
+        "startup",
+        "founders",
+        "fintech",
+        "in-person"
+      ],
+      "predicted": [
+        "fintech",
+        "startup",
+        "founders",
+        "networking",
+        "in-person"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "prompt": "Academic conference on computational linguistics or NLP in Europe 2025",
+      "gold": [
+        "conference",
+        "computational linguistics",
+        "nlp",
+        "europe",
+        "academic",
+        "2025"
+      ],
+      "predicted": [
+        "computational linguistics",
+        "nlp conference",
+        "europe",
+        "academic",
+        "2025",
+        "computational linguistics conference",
+        "nlp event",
+        "europe conference",
+        "linguistics conference",
+        "nlp in europe"
+      ],
+      "precision": 0.4,
+      "recall": 0.667,
+      "f1": 0.5
+    }
+  ]
+}
